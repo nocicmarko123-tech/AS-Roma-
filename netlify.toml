@@ -1,0 +1,3 @@
+# Drag this folder onto Netlify (or set publish = ".").
+[build]
+  publish = "."
